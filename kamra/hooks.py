@@ -110,6 +110,7 @@ required_apps = ["payments"]
 # Localization packs by country (regional_overrides style). A future
 # kamra_uae APP declares its own to claim "United Arab Emirates".
 kamra_localization = {
+	"Mauritania": "kamra.localization.mauritania",
 	"India": "kamra.localization.india",
 	"Indonesia": "kamra.localization.indonesia",
 	"Thailand": "kamra.localization.thailand",
